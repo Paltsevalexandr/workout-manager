@@ -46,6 +46,8 @@ next-env.d.ts
 /.windsurf/skills/
 
 TODO.txt
+TODO.md
+TODO2.md
 
 /generated/prisma
 
